@@ -1,7 +1,7 @@
 {
   "devDependencies": {
-    "lerna": "4.0.0",
-    "npm-check-updates": "12.2.1"
+    "lerna": "9.0.7",
+    "npm-check-updates": "20.0.0"
   },
   "private": true,
   "scripts": {
